@@ -1,0 +1,17 @@
+Version 4
+SymbolType BLOCK
+RECTANGLE Normal -32 -40 32 40
+WINDOW 0 0 -40 Bottom 2
+WINDOW 3 0 40 Top 2
+SYMATTR Prefix X
+SYMATTR Value OPAMPF2022
+SYMATTR ModelFile C:\Users\39350\Desktop\PROGETTO DI CIRCUITI\esame\sim_2\amp2stadi.cir
+PIN -32 16 LEFT 8
+PINATTR PinName 3
+PINATTR SpiceOrder 1
+PIN -32 -16 LEFT 8
+PINATTR PinName 2
+PINATTR SpiceOrder 2
+PIN 32 0 RIGHT 8
+PINATTR PinName 8
+PINATTR SpiceOrder 3

@@ -1,0 +1,58 @@
+* diff folded cascode_CS (amp2stadi)
+
+
+.model NMOS NMOS(LEVEL=1, VTO=0.75, KP=110e-6, GAMMA=0.4, LAMBDA=0.04, PHI=0.7, tox=9.6e-9, cj=350e-6, cjsw=120e-12, pb=0.8, mj=0.33, mjsw=0.33, cgso=0.046e-9, cgdo=0.046e-9 )
+.model PMOS PMOS(LEVEL=1, VTO=-0.75, KP=50e-6, GAMMA=0.57, LAMBDA=0.05, PHI=0.8, tox=9.6e-9, cj=350e-6, cjsw=120e-12, pb=0.8, mj=0.33, mjsw=0.33, cgso=0.046e-9, cgdo=0.046e-9 )
+
+* Mx Drain Gate Sourece Bulk L= W=
+
+
+ .SUBCKT OPAMPF 2 1 16
+
+* coppia differenziale
+M1 4 1 3 0 NMOS L=1u W=7.18u
+M2 5 2 3 0 NMOS L=1u W=7.18u
+*
+* cascode transistors
+M3 4 14 11 11 PMOS L=1u W=19.2u
+M4 5 14 11 11 PMOS L=1u W=19.2u
+M6 7 9 4 11   PMOS L=1u W=12.8u
+M7 8 9 5 11   PMOS L=1u W=12.8u
+*
+* circuito di polarizzazione
+M5 3 13 0 0      NMOS L=1u W=44u
+M8 7 7 0 0       NMOS L=1u W=1.45u
+M9 8 7 0 0       NMOS L=1u W=1.45u
+M10 9 13 0 0     NMOS L=1u W=44u
+M11 10 9 12 11   PMOS L=1u W=12.8u
+M12 12 10 11 11  PMOS L=1u W=12.8u
+M15 14 14 11 11  PMOS L=1u W=19.2u
+
+M16 13 13 0 0    NMOS L=1u W=44u
+Ibias 14 13 DC 20u
+R1 10 9 12.5k
+
+* stadio di uscita
+M13 16 10 11 11   PMOS L=1u W=200.96u
+M14 16 8 0 0      NMOS L=1u W=22.84u
+
+* tensioni di alimentazione
+Vdd 11 0 2V
+*v1 1 0 DC 1.5V
+*v2 2 0 DC 1.5V
+
+* compensazione
+
+Cc 8 16 2p
+
+
+* capacità di carico
+cl 16 0 10p
+
+
+  .OP
+
+.ENDS OPAMPF
+
+
+*

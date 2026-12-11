@@ -1,0 +1,162 @@
+LTspice 24.0.9 for Windows
+Circuit: * C:\Users\39350\Desktop\Lab of inteligent sensor system\sim_2\Draft2.asc
+Start Time: Fri Nov  7 11:27:16 2025
+solver = Normal
+Maximum thread count: 16
+tnom = 27
+temp = 27
+method = modified trap
+Model "nmos": Oxide thickness thinner than recommended for a level 1 MOSFET.
+Instance "m:u1:1": Length shorter than recommended for a level 1 MOSFET.
+Instance "m:u1:1": Width narrower than recommended for a level 1 MOSFET.
+Instance "m:u1:2": Length shorter than recommended for a level 1 MOSFET.
+Instance "m:u1:2": Width narrower than recommended for a level 1 MOSFET.
+Instance "m:u1:5": Length shorter than recommended for a level 1 MOSFET.
+Instance "m:u1:8": Length shorter than recommended for a level 1 MOSFET.
+Instance "m:u1:8": Width narrower than recommended for a level 1 MOSFET.
+Instance "m:u1:9": Length shorter than recommended for a level 1 MOSFET.
+Instance "m:u1:9": Width narrower than recommended for a level 1 MOSFET.
+Instance "m:u1:10": Length shorter than recommended for a level 1 MOSFET.
+Instance "m:u1:16": Length shorter than recommended for a level 1 MOSFET.
+Instance "m:u1:14": Length shorter than recommended for a level 1 MOSFET.
+Instance "m:u2:1": Length shorter than recommended for a level 1 MOSFET.
+Instance "m:u2:1": Width narrower than recommended for a level 1 MOSFET.
+Instance "m:u2:2": Length shorter than recommended for a level 1 MOSFET.
+Instance "m:u2:2": Width narrower than recommended for a level 1 MOSFET.
+Instance "m:u2:5": Length shorter than recommended for a level 1 MOSFET.
+Instance "m:u2:8": Length shorter than recommended for a level 1 MOSFET.
+Instance "m:u2:8": Width narrower than recommended for a level 1 MOSFET.
+Instance "m:u2:9": Length shorter than recommended for a level 1 MOSFET.
+Instance "m:u2:9": Width narrower than recommended for a level 1 MOSFET.
+Instance "m:u2:10": Length shorter than recommended for a level 1 MOSFET.
+Instance "m:u2:16": Length shorter than recommended for a level 1 MOSFET.
+Instance "m:u2:14": Length shorter than recommended for a level 1 MOSFET.
+Instance "m:u3:1": Length shorter than recommended for a level 1 MOSFET.
+Instance "m:u3:1": Width narrower than recommended for a level 1 MOSFET.
+Instance "m:u3:2": Length shorter than recommended for a level 1 MOSFET.
+Instance "m:u3:2": Width narrower than recommended for a level 1 MOSFET.
+Instance "m:u3:5": Length shorter than recommended for a level 1 MOSFET.
+Instance "m:u3:8": Length shorter than recommended for a level 1 MOSFET.
+Instance "m:u3:8": Width narrower than recommended for a level 1 MOSFET.
+Instance "m:u3:9": Length shorter than recommended for a level 1 MOSFET.
+Instance "m:u3:9": Width narrower than recommended for a level 1 MOSFET.
+Instance "m:u3:10": Length shorter than recommended for a level 1 MOSFET.
+Instance "m:u3:16": Length shorter than recommended for a level 1 MOSFET.
+Instance "m:u3:14": Length shorter than recommended for a level 1 MOSFET.
+Instance "m:u4:1": Length shorter than recommended for a level 1 MOSFET.
+Instance "m:u4:1": Width narrower than recommended for a level 1 MOSFET.
+Instance "m:u4:2": Length shorter than recommended for a level 1 MOSFET.
+Instance "m:u4:2": Width narrower than recommended for a level 1 MOSFET.
+Instance "m:u4:5": Length shorter than recommended for a level 1 MOSFET.
+Instance "m:u4:8": Length shorter than recommended for a level 1 MOSFET.
+Instance "m:u4:8": Width narrower than recommended for a level 1 MOSFET.
+Instance "m:u4:9": Length shorter than recommended for a level 1 MOSFET.
+Instance "m:u4:9": Width narrower than recommended for a level 1 MOSFET.
+Instance "m:u4:10": Length shorter than recommended for a level 1 MOSFET.
+Instance "m:u4:16": Length shorter than recommended for a level 1 MOSFET.
+Instance "m:u4:14": Length shorter than recommended for a level 1 MOSFET.
+Instance "m:u5:1": Length shorter than recommended for a level 1 MOSFET.
+Instance "m:u5:1": Width narrower than recommended for a level 1 MOSFET.
+Instance "m:u5:2": Length shorter than recommended for a level 1 MOSFET.
+Instance "m:u5:2": Width narrower than recommended for a level 1 MOSFET.
+Instance "m:u5:5": Length shorter than recommended for a level 1 MOSFET.
+Instance "m:u5:8": Length shorter than recommended for a level 1 MOSFET.
+Instance "m:u5:8": Width narrower than recommended for a level 1 MOSFET.
+Instance "m:u5:9": Length shorter than recommended for a level 1 MOSFET.
+Instance "m:u5:9": Width narrower than recommended for a level 1 MOSFET.
+Instance "m:u5:10": Length shorter than recommended for a level 1 MOSFET.
+Instance "m:u5:16": Length shorter than recommended for a level 1 MOSFET.
+Instance "m:u5:14": Length shorter than recommended for a level 1 MOSFET.
+Model "pmos": Oxide thickness thinner than recommended for a level 1 MOSFET.
+Instance "m:u1:3": Length shorter than recommended for a level 1 MOSFET.
+Instance "m:u1:4": Length shorter than recommended for a level 1 MOSFET.
+Instance "m:u1:6": Length shorter than recommended for a level 1 MOSFET.
+Instance "m:u1:7": Length shorter than recommended for a level 1 MOSFET.
+Instance "m:u1:11": Length shorter than recommended for a level 1 MOSFET.
+Instance "m:u1:12": Length shorter than recommended for a level 1 MOSFET.
+Instance "m:u1:15": Length shorter than recommended for a level 1 MOSFET.
+Instance "m:u1:13": Length shorter than recommended for a level 1 MOSFET.
+Instance "m:u2:3": Length shorter than recommended for a level 1 MOSFET.
+Instance "m:u2:4": Length shorter than recommended for a level 1 MOSFET.
+Instance "m:u2:6": Length shorter than recommended for a level 1 MOSFET.
+Instance "m:u2:7": Length shorter than recommended for a level 1 MOSFET.
+Instance "m:u2:11": Length shorter than recommended for a level 1 MOSFET.
+Instance "m:u2:12": Length shorter than recommended for a level 1 MOSFET.
+Instance "m:u2:15": Length shorter than recommended for a level 1 MOSFET.
+Instance "m:u2:13": Length shorter than recommended for a level 1 MOSFET.
+Instance "m:u3:3": Length shorter than recommended for a level 1 MOSFET.
+Instance "m:u3:4": Length shorter than recommended for a level 1 MOSFET.
+Instance "m:u3:6": Length shorter than recommended for a level 1 MOSFET.
+Instance "m:u3:7": Length shorter than recommended for a level 1 MOSFET.
+Instance "m:u3:11": Length shorter than recommended for a level 1 MOSFET.
+Instance "m:u3:12": Length shorter than recommended for a level 1 MOSFET.
+Instance "m:u3:15": Length shorter than recommended for a level 1 MOSFET.
+Instance "m:u3:13": Length shorter than recommended for a level 1 MOSFET.
+Instance "m:u4:3": Length shorter than recommended for a level 1 MOSFET.
+Instance "m:u4:4": Length shorter than recommended for a level 1 MOSFET.
+Instance "m:u4:6": Length shorter than recommended for a level 1 MOSFET.
+Instance "m:u4:7": Length shorter than recommended for a level 1 MOSFET.
+Instance "m:u4:11": Length shorter than recommended for a level 1 MOSFET.
+Instance "m:u4:12": Length shorter than recommended for a level 1 MOSFET.
+Instance "m:u4:15": Length shorter than recommended for a level 1 MOSFET.
+Instance "m:u4:13": Length shorter than recommended for a level 1 MOSFET.
+Instance "m:u5:3": Length shorter than recommended for a level 1 MOSFET.
+Instance "m:u5:4": Length shorter than recommended for a level 1 MOSFET.
+Instance "m:u5:6": Length shorter than recommended for a level 1 MOSFET.
+Instance "m:u5:7": Length shorter than recommended for a level 1 MOSFET.
+Instance "m:u5:11": Length shorter than recommended for a level 1 MOSFET.
+Instance "m:u5:12": Length shorter than recommended for a level 1 MOSFET.
+Instance "m:u5:15": Length shorter than recommended for a level 1 MOSFET.
+Instance "m:u5:13": Length shorter than recommended for a level 1 MOSFET.
+v3: Missing value, assumed 0V @ DC
+Direct Newton iteration failed to find .op point.  (Use ".option noopiter" to skip.)
+Starting Gmin stepping
+Gmin = 10
+Gmin = 1.07374
+Gmin = 0.115292
+Gmin = 0.0123794
+Gmin = 0.00132923
+Gmin = 0.000142725
+Gmin = 1.5325e-05
+vernier = 0.5
+vernier = 0.25
+vernier = 0.125
+Gmin = 8.9513e-06
+vernier = 0.0625
+vernier = 0.03125
+vernier = 0.015625
+Gmin = 8.67734e-06
+vernier = 0.0208333
+vernier = 0.0277778
+Gmin = 8.25592e-06
+vernier = 0.037037
+Gmin = 7.61595e-06
+vernier = 0.0493827
+vernier = 0.0658435
+Gmin = 6.67539e-06
+vernier = 0.0877914
+vernier = 0.117055
+Gmin = 5.42132e-06
+vernier = 0.156073
+Gmin = 3.87575e-06
+vernier = 0.208098
+vernier = 0.277464
+Gmin = 2.25008e-06
+vernier = 0.369952
+vernier = 0.493269
+Gmin = 9.63423e-07
+vernier = 0.657691
+Gmin = 2.51624e-07
+vernier = 0.876922
+vernier = 1
+Gmin = 3.36819e-08
+Gmin = 3.61656e-09
+Gmin = 3.88325e-10
+Gmin = 4.16961e-11
+Gmin = 4.47709e-12
+Gmin = 4.80724e-13
+Gmin = 0
+Gmin stepping succeeded in finding the operating point.
+
+Total elapsed time: 0.113 seconds.
+
